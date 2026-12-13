@@ -1,0 +1,24 @@
+{
+  "name": "ai-leadership-coaching-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency MCP server for leaders managing employees who build with AI (shadow AI, vibe coding, Creator Shift, Locked Core Open Edge). By Tue Beck Saarie (mrbeck.dk).",
+  "type": "module",
+  "bin": {
+    "ai-leadership-coaching-mcp": "./index.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "ai-leadership",
+    "shadow-ai",
+    "skygge-ai",
+    "vibe-coding",
+    "management",
+    "coaching",
+    "mrbeck"
+  ],
+  "author": "Tue Beck Saarie <beck@mrbeck.dk> (https://mrbeck.dk)",
+  "license": "MIT"
+}
